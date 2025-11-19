@@ -1,0 +1,78 @@
+/* Fondo del header */
+.header-background {
+    background-color: #062b4f;
+}
+
+/* Header principal */
+.header {
+    display: flex;
+    justify-content: space-between;
+    /* Logo a la izquierda, botones y perfil a la derecha */
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #fff;
+    border-radius: 0 0 60px 60px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    position: relative;
+    flex-wrap: wrap;
+    /* Para que no se rompa en pantallas pequeñas */
+}
+
+/* Fondo verde decorativo */
+.nav-menu::after {
+  content: "";
+  position: absolute;
+  top: 50%; 
+  left: -65px;           /* sobresale un poco a los lados */
+  transform: translateY(-50%);
+  width: calc(100% + 130px); /* ancho total + sobrante lateral */
+  height: 162%;          /* más alto que los botones */
+  background-color: #39A935;
+  border-radius: 0 0 60px 60px; 
+  z-index: 0; 
+}
+
+/* Logo */
+.logo img {
+    height: 58px;
+    z-index: 1;
+}
+
+/* Contenedor de los botones */
+.nav-menu {
+    display: flex;
+    gap: 40px;
+    /* Espacio entre botones */
+    position: relative;
+}
+
+/* Botones estilo uniforme */
+.nav-item {
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 28px;
+    border-radius: 25px;
+    border: 2px solid transparent;
+    font-weight: 600;
+    transition: all 0.3s;
+    display: inline-block;
+    text-align: center;
+    position: relative;
+    /* para que estén sobre el fondo verde */
+    z-index: 1;
+}
+
+/* Hover */
+.nav-item:hover {
+    background-color: #3d3d3d;
+    font-style: italic;
+}
+
+/* Botón activo */
+.nav-item.active {
+    background-color: #fff;
+    color: #000;
+    border: 2px solid #000;
+    font-weight: 700;
+}

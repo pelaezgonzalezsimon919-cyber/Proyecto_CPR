@@ -1,0 +1,82 @@
+/* Contenedor global */
+.dashboard-container {
+    display: flex;
+    gap: 40px;
+    padding: 30px 40px;
+}
+
+body {
+    background-color: #062b4f;
+    margin: 0;
+    padding: 0;
+    overscroll-behavior-y: contain;
+    /* evita que el scroll “rebote” muestre otro fondo */
+}
+
+/* Contenedor principal de la página */
+.main-content {
+    background-color: #ffffff;
+    /* azul solo dentro del contenido */
+    min-height: 80vh;
+    /* ocupa casi toda la altura de la pantalla */
+    margin: 40px auto;
+    /* margen arriba/abajo y centrado horizontal */
+    padding: 20px;
+    /* espacio interno */
+    border-radius: 20px;
+    /* esquinas redondeadas */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    /* “efecto de elevación” */
+    max-width: 2000px; 
+    /*evita que no se estire demasiado el azul, para que se vea blanco a los lados */
+}
+
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding-top: 10px;
+    border-right: 2px solid #ccc;
+}
+
+/* Botón verde "Agregar caso" */
+.btn-agregar {
+    background-color: #39A935;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-agregar:hover {
+    background-color: #2f8b2c;
+}
+
+/* Cada bloque (Asignados, No atendido, etc.) */
+.sidebar-section {
+    display: flex;
+    justify-content: space-between;
+    background-color: #c8e9c6;
+    padding: 12px 15px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* Número */
+.sidebar-section .num {
+    font-weight: 700;
+    color: #000;
+}
+
+/* Contenido principal */
+.dashboard-content {
+    flex: 1;
+    padding: 15px;
+}
